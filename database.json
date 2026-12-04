@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-04T09:44:39.337Z",
+  "geradoEm": "2026-12-04T19:46:05.893Z",
   "itens": [
     {
       "ID": 9906,
@@ -3717,7 +3717,7 @@
       "ID_Pai": "Nenhum",
       "Story_Points": null,
       "Data_Criacao": "2026-08-11T16:31:13.65Z",
-      "Ultima_Alteracao": "2026-12-03T14:30:57.18Z",
+      "Ultima_Alteracao": "2026-12-04T18:57:37.42Z",
       "Dias_Ciclo": null,
       "URL": "https://dev.azure.com/lamoda/Digital/_workitems/edit/14114"
     },
@@ -6665,14 +6665,14 @@
       "ID": 15289,
       "Tipo": "Problema",
       "Titulo": "[LP] Quantidade de itens parametrizado para resultado da busca não funciona",
-      "Status": "Active",
+      "Status": "Code Review",
       "Sprint": "Digital\\Sprint 50-2026",
       "Responsavel": "Gustavo De Souza Arruda",
       "Tags": "ecommerce",
       "ID_Pai": "Nenhum",
       "Story_Points": 3,
       "Data_Criacao": "2026-10-15T17:48:09.637Z",
-      "Ultima_Alteracao": "2026-12-01T18:43:14.72Z",
+      "Ultima_Alteracao": "2026-12-04T18:57:32.933Z",
       "Dias_Ciclo": null,
       "URL": "https://dev.azure.com/lamoda/Digital/_workitems/edit/15289"
     },
@@ -6702,7 +6702,7 @@
       "ID_Pai": "Nenhum",
       "Story_Points": 2,
       "Data_Criacao": "2026-10-15T17:49:32.837Z",
-      "Ultima_Alteracao": "2026-12-03T15:15:14.147Z",
+      "Ultima_Alteracao": "2026-12-04T18:57:35.98Z",
       "Dias_Ciclo": null,
       "URL": "https://dev.azure.com/lamoda/Digital/_workitems/edit/15294"
     },
