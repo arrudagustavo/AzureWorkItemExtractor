@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-10T01:33:48.134Z",
+  "geradoEm": "2026-12-10T22:06:10.294Z",
   "itens": [
     {
       "ID": 9906,
@@ -3717,7 +3717,7 @@
       "ID_Pai": "Nenhum",
       "Story_Points": null,
       "Data_Criacao": "2026-08-11T16:31:13.65Z",
-      "Ultima_Alteracao": "2026-12-07T23:21:12.42Z",
+      "Ultima_Alteracao": "2026-12-10T16:57:36.523Z",
       "Dias_Ciclo": null,
       "URL": "https://dev.azure.com/lamoda/Digital/_workitems/edit/14114"
     },
@@ -5070,6 +5070,21 @@
       "Ultima_Alteracao": "2026-09-18T16:30:19.49Z",
       "Dias_Ciclo": null,
       "URL": "https://dev.azure.com/lamoda/Digital/_workitems/edit/14776"
+    },
+    {
+      "ID": 14782,
+      "Tipo": "Bug",
+      "Titulo": "[MY] Conflito no cadastro de promoção - MD e Vtex",
+      "Status": "Active",
+      "Sprint": "Digital\\Sprint 50-2026",
+      "Responsavel": "Felipe da Silva",
+      "Tags": "ecommerce",
+      "ID_Pai": 15291,
+      "Story_Points": null,
+      "Data_Criacao": "2026-09-18T19:17:50.147Z",
+      "Ultima_Alteracao": "2026-12-10T13:44:31.503Z",
+      "Dias_Ciclo": null,
+      "URL": "https://dev.azure.com/lamoda/Digital/_workitems/edit/14782"
     },
     {
       "ID": 14814,
@@ -6692,6 +6707,21 @@
       "URL": "https://dev.azure.com/lamoda/Digital/_workitems/edit/15289"
     },
     {
+      "ID": 15291,
+      "Tipo": "Problema",
+      "Titulo": "[MY] Conflito no cadastro de promoção - MD e Vtex",
+      "Status": "Active",
+      "Sprint": "Digital\\Sprint 50-2026",
+      "Responsavel": "Gustavo De Souza Arruda",
+      "Tags": "ecommerce",
+      "ID_Pai": "Nenhum",
+      "Story_Points": null,
+      "Data_Criacao": "2026-10-15T17:48:54.56Z",
+      "Ultima_Alteracao": "2026-12-10T16:47:06.887Z",
+      "Dias_Ciclo": null,
+      "URL": "https://dev.azure.com/lamoda/Digital/_workitems/edit/15291"
+    },
+    {
       "ID": 15292,
       "Tipo": "Problema",
       "Titulo": "[LP] Ajustes de UX - Mobile",
@@ -7265,14 +7295,14 @@
       "ID": 15500,
       "Tipo": "Task",
       "Titulo": "[LP] Cards de produto",
-      "Status": "New",
+      "Status": "Active",
       "Sprint": "Digital\\Sprint 50-2026",
       "Responsavel": "Marlon Cligio Almeida Coutinho",
       "Tags": "UX",
       "ID_Pai": 15397,
       "Story_Points": 5,
       "Data_Criacao": "2026-10-29T18:14:22.167Z",
-      "Ultima_Alteracao": "2026-11-27T13:46:28.043Z",
+      "Ultima_Alteracao": "2026-12-10T17:56:37.387Z",
       "Dias_Ciclo": null,
       "URL": "https://dev.azure.com/lamoda/Digital/_workitems/edit/15500"
     },
@@ -7280,14 +7310,14 @@
       "ID": 15501,
       "Tipo": "Task",
       "Titulo": "[LP] Brinde",
-      "Status": "Active",
+      "Status": "Code Review",
       "Sprint": "Digital\\Sprint 50-2026",
       "Responsavel": "Marlon Cligio Almeida Coutinho",
       "Tags": "UX",
       "ID_Pai": 15397,
       "Story_Points": 3,
       "Data_Criacao": "2026-10-29T18:16:13.26Z",
-      "Ultima_Alteracao": "2026-12-07T14:19:12.473Z",
+      "Ultima_Alteracao": "2026-12-10T17:55:24.93Z",
       "Dias_Ciclo": null,
       "URL": "https://dev.azure.com/lamoda/Digital/_workitems/edit/15501"
     },
@@ -7715,14 +7745,14 @@
       "ID": 16192,
       "Tipo": "Task",
       "Titulo": "[MY] Brinde",
-      "Status": "Active",
+      "Status": "Code Review",
       "Sprint": "Digital\\Sprint 50-2026",
       "Responsavel": "Marlon Cligio Almeida Coutinho",
       "Tags": "UX",
       "ID_Pai": 15397,
       "Story_Points": 3,
       "Data_Criacao": "2026-12-01T18:46:20.043Z",
-      "Ultima_Alteracao": "2026-12-07T14:19:05.59Z",
+      "Ultima_Alteracao": "2026-12-10T17:56:21.117Z",
       "Dias_Ciclo": null,
       "URL": "https://dev.azure.com/lamoda/Digital/_workitems/edit/16192"
     },
@@ -7745,14 +7775,14 @@
       "ID": 16194,
       "Tipo": "Task",
       "Titulo": "[MY] Cards de produto",
-      "Status": "New",
+      "Status": "Active",
       "Sprint": "Digital\\Sprint 50-2026",
       "Responsavel": "Marlon Cligio Almeida Coutinho",
       "Tags": "UX",
       "ID_Pai": 15397,
       "Story_Points": 5,
       "Data_Criacao": "2026-12-01T18:47:56.847Z",
-      "Ultima_Alteracao": "2026-12-07T14:19:20.767Z",
+      "Ultima_Alteracao": "2026-12-10T17:56:44.067Z",
       "Dias_Ciclo": null,
       "URL": "https://dev.azure.com/lamoda/Digital/_workitems/edit/16194"
     },
@@ -7935,6 +7965,21 @@
       "Ultima_Alteracao": "2026-12-09T14:52:31.903Z",
       "Dias_Ciclo": 1.1,
       "URL": "https://dev.azure.com/lamoda/Digital/_workitems/edit/16335"
+    },
+    {
+      "ID": 16493,
+      "Tipo": "User Story",
+      "Titulo": "[LP][MY] Melhorias template de Black Friday",
+      "Status": "New",
+      "Sprint": "Digital\\Sprint 51-2026",
+      "Responsavel": "Gustavo De Souza Arruda",
+      "Tags": "ecommerce",
+      "ID_Pai": "Nenhum",
+      "Story_Points": null,
+      "Data_Criacao": "2026-12-10T16:40:30.813Z",
+      "Ultima_Alteracao": "2026-12-10T19:04:31.033Z",
+      "Dias_Ciclo": null,
+      "URL": "https://dev.azure.com/lamoda/Digital/_workitems/edit/16493"
     }
   ]
 }
