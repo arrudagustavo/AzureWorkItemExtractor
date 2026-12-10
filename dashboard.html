@@ -9,9 +9,9 @@
 <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
   :root{
-    --bg:#05080F; --panel:#080E1A; --panel2:#0A1424; --well:#060B14;
-    --line:#16202F; --line2:#22314A;
-    --text:#E6EEFB; --muted:#7C8BA3; --dim:#4A5A70;
+    --bg:#05080F; --panel:#101A2C; --panel2:#14213A; --well:#0B1322;
+    --line:#22304A; --line2:#2E4160;
+    --text:#E6EEFB; --muted:#7C8BA3; --dim:#5E6F89;
     --cyan:#22D3EE; --blue:#3B82F6; --green:#22C55E; --amber:#FBBF24; --red:#F43F5E; --violet:#A855F7; --sky:#38BDF8; --slate:#94A3B8;
     --mono:'JetBrains Mono',ui-monospace,monospace; --disp:'Space Grotesk','Segoe UI',sans-serif;
   }
@@ -165,7 +165,7 @@
   .p-sub{font-family:var(--mono);font-size:9px;letter-spacing:.5px;color:var(--dim);font-weight:400}
   .p-desc{font-family:var(--mono);font-size:9px;color:var(--dim);margin-top:4px}
   .p-meta{display:flex;align-items:center;gap:10px;font-family:var(--mono);font-size:8.5px;letter-spacing:1px;color:var(--dim);white-space:nowrap}
-  .chip{display:flex;align-items:center;gap:5px;padding:4px 8px;border:1px solid var(--line);border-radius:3px;background:#0B1424;font-family:var(--mono);font-size:8px;letter-spacing:1px;color:var(--dim)}
+  .chip{display:flex;align-items:center;gap:5px;padding:4px 8px;border:1px solid var(--line);border-radius:3px;background:#16223A;font-family:var(--mono);font-size:8px;letter-spacing:1px;color:var(--dim)}
   .chip.acc{color:var(--cyan);border-color:#22D3EE44;background:#0C1B26}
 
   .kpis{display:grid;grid-template-columns:repeat(6,1fr);gap:12px;margin-top:14px}
@@ -201,7 +201,7 @@
   .s-val b{font-size:22px;font-weight:700;line-height:.95;font-variant-numeric:tabular-nums;transition:color .2s,text-shadow .2s}
   .s-val span{font-size:9px;color:var(--dim)}
   .stage:hover .s-val b{color:var(--c);text-shadow:0 0 18px var(--c)}
-  .s-track{height:3px;background:#111C2E;border-radius:2px;overflow:hidden}
+  .s-track{height:3px;background:#1A2740;border-radius:2px;overflow:hidden}
   .s-track i{display:block;height:100%;background:var(--c);border-radius:2px;opacity:.8;transition:width .6s cubic-bezier(.2,.8,.2,1),opacity .2s}
   .stage:hover .s-track i{opacity:1;box-shadow:0 0 12px var(--c)}
   .conn{width:26px;flex:0 0 auto;display:flex;justify-content:center;color:#2C3D57;transition:color .3s,transform .3s}
@@ -227,18 +227,18 @@
   .pivot-panel{margin-top:12px;padding:13px 16px 16px}
   #pivotWrap{overflow:auto;max-height:520px}
   #pivotWrap table{width:100%;border-collapse:separate;border-spacing:0;font-family:var(--mono);font-size:11px}
-  #pivotWrap th,#pivotWrap td{padding:0 18px;text-align:right;white-space:nowrap;height:42px;border-bottom:1px solid #101B2C;transition:background .15s,color .15s}
+  #pivotWrap th,#pivotWrap td{padding:0 18px;text-align:right;white-space:nowrap;height:42px;border-bottom:1px solid #1C2A42;transition:background .15s,color .15s}
   #pivotWrap th:first-child,#pivotWrap td:first-child{text-align:left;position:sticky;left:0;background:var(--panel);z-index:2;padding-left:12px}
   #pivotWrap thead th{height:34px;background:var(--well);color:var(--muted);font-weight:700;font-size:8.5px;letter-spacing:1px;border-bottom:1px solid var(--line2);position:sticky;top:0;z-index:3}
   #pivotWrap thead th:first-child{z-index:4}
   #pivotWrap td[data-heat]{background-color:var(--heat)}
   #pivotWrap th .thdot{display:inline-block;width:5px;height:5px;border-radius:1px;margin-right:6px;vertical-align:middle}
-  #pivotWrap tbody tr:hover td{background:#0C1A28;color:#fff}
+  #pivotWrap tbody tr:hover td{background:#1A2A42;color:#fff}
   #pivotWrap tbody tr:hover td[data-heat]{background-color:var(--heat);filter:brightness(1.45)}
   #pivotWrap tbody tr:hover td:first-child{box-shadow:inset 2px 0 0 var(--cyan);color:var(--cyan)}
   #pivotWrap tbody td:first-child{font-weight:700;font-size:10.5px;color:var(--text)}
   #pivotWrap .total-col{color:var(--cyan);font-weight:700}
-  #pivotWrap .total-row td{font-weight:700;color:#fff;background:#0B1424;border-top:1px solid var(--line2);height:46px}
+  #pivotWrap .total-row td{font-weight:700;color:#fff;background:#16223A;border-top:1px solid var(--line2);height:46px}
   #pivotWrap .total-row td.total-col{font-size:14px}
   #pivotWrap .zero{color:#26364E}
   #pivotWrap td[data-heat]:hover{box-shadow:inset 0 0 0 1px #22D3EE66;color:#fff}
@@ -247,7 +247,7 @@
   .arows{display:flex;flex-direction:column;gap:9px;flex:1;min-height:0;overflow:auto;padding-right:2px}
   .arow{display:flex;align-items:center;gap:8px}
   .aname{width:86px;flex:0 0 auto;font-family:var(--mono);font-size:8.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-  .abar{display:flex;height:12px;gap:1px;min-width:6px;border-radius:1px;overflow:hidden;background:#0B1424;transition:transform .2s}
+  .abar{display:flex;height:12px;gap:1px;min-width:6px;border-radius:1px;overflow:hidden;background:#16223A;transition:transform .2s}
   .abar i{display:block;height:12px;transition:filter .2s}
   .arow:hover .abar{transform:scaleX(1.01);filter:drop-shadow(0 0 8px #22D3EE33)}
   .arow:hover .abar i{filter:brightness(1.25)}
@@ -1299,7 +1299,7 @@
       ctx.fillStyle = '#E6EEFB';
       ctx.font = `600 26px ${MONO}`;
       ctx.fillText(big, cx, cy - 6);
-      ctx.fillStyle = active.length ? '#22D3EE' : '#4A5A70';
+      ctx.fillStyle = active.length ? '#22D3EE' : '#6B7C95';
       ctx.font = `600 8px ${MONO}`;
       const label = small.length > 16 ? small.slice(0,16) : small;
       ctx.fillText(label, cx, cy + 14);
@@ -1315,9 +1315,9 @@
     Chart.defaults.font.size = 9;
     destroyCharts();
 
-    const gridY = { color:'rgba(34,211,238,0.07)', drawTicks:false };
-    const axisX = { grid:{ display:false }, border:{ display:false }, ticks:{ color:'#4A5A70', font:{ family:MONO, size:9 }, padding:6 } };
-    const axisY = { beginAtZero:true, grid:gridY, border:{ display:false }, ticks:{ color:'#4A5A70', font:{ family:MONO, size:9 }, maxTicksLimit:5, padding:6 } };
+    const gridY = { color:'rgba(34,211,238,0.10)', drawTicks:false };
+    const axisX = { grid:{ display:false }, border:{ display:false }, ticks:{ color:'#6B7C95', font:{ family:MONO, size:9 }, padding:6 } };
+    const axisY = { beginAtZero:true, grid:gridY, border:{ display:false }, ticks:{ color:'#6B7C95', font:{ family:MONO, size:9 }, maxTicksLimit:5, padding:6 } };
     const legend = { position:'bottom', labels:{ boxWidth:6, boxHeight:6, usePointStyle:true, pointStyle:'rectRounded', padding:12, color:'#7C8BA3', font:{ family:MONO, size:9 } } };
 
     function stackedBar(canvasId, labels, series, baseColors, opts){
@@ -1393,7 +1393,7 @@
     if (statusCanvas){
       charts.status = new Chart(statusCanvas, {
         type:'doughnut',
-        data:{ labels:d.states, datasets:[{ data:d.perState, backgroundColor:d.states.map(s => statusColor(s)), borderWidth:1, borderColor:'#05080F', hoverBorderColor:'#22D3EE', hoverBorderWidth:1.5, hoverOffset:8 }] },
+        data:{ labels:d.states, datasets:[{ data:d.perState, backgroundColor:d.states.map(s => statusColor(s)), borderWidth:1, borderColor:'#101A2C', hoverBorderColor:'#22D3EE', hoverBorderWidth:1.5, hoverOffset:8 }] },
         options:{
           responsive:true, maintainAspectRatio:false, cutout:'74%', radius:'84%',
           animation:{ duration:650, easing:'easeOutQuart' },
@@ -1416,7 +1416,7 @@
     if (typeCanvas){
       charts.type = new Chart(typeCanvas, {
         type:'pie',
-        data:{ labels:d.tipos, datasets:[{ data:d.perTipo, backgroundColor:d.tipos.map(t => tipoColor(t)), borderWidth:1, borderColor:'#05080F', hoverBorderColor:'#22D3EE', hoverBorderWidth:1.5, hoverOffset:8 }] },
+        data:{ labels:d.tipos, datasets:[{ data:d.perTipo, backgroundColor:d.tipos.map(t => tipoColor(t)), borderWidth:1, borderColor:'#101A2C', hoverBorderColor:'#22D3EE', hoverBorderWidth:1.5, hoverOffset:8 }] },
         options:{
           responsive:true, maintainAspectRatio:false, radius:'88%',
           animation:{ duration:650, easing:'easeOutQuart' },
