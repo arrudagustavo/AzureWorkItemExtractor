@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-10T22:06:10.294Z",
+  "geradoEm": "2026-12-11T04:29:06.890Z",
   "itens": [
     {
       "ID": 9906,
@@ -5075,14 +5075,14 @@
       "ID": 14782,
       "Tipo": "Bug",
       "Titulo": "[MY] Conflito no cadastro de promoção - MD e Vtex",
-      "Status": "Active",
+      "Status": "Aguardando Deploy",
       "Sprint": "Digital\\Sprint 50-2026",
       "Responsavel": "Felipe da Silva",
       "Tags": "ecommerce",
       "ID_Pai": 15291,
       "Story_Points": null,
       "Data_Criacao": "2026-09-18T19:17:50.147Z",
-      "Ultima_Alteracao": "2026-12-10T13:44:31.503Z",
+      "Ultima_Alteracao": "2026-12-11T00:28:55.73Z",
       "Dias_Ciclo": null,
       "URL": "https://dev.azure.com/lamoda/Digital/_workitems/edit/14782"
     },
@@ -6992,6 +6992,21 @@
       "URL": "https://dev.azure.com/lamoda/Digital/_workitems/edit/15407"
     },
     {
+      "ID": 15411,
+      "Tipo": "Problema",
+      "Titulo": "[LP][MY] Pop-up de captação de leads MOB.",
+      "Status": "New",
+      "Sprint": "Digital\\Sprint 50-2026",
+      "Responsavel": "Gustavo De Souza Arruda",
+      "Tags": "ecommerce",
+      "ID_Pai": "Nenhum",
+      "Story_Points": null,
+      "Data_Criacao": "2026-10-22T20:33:04.047Z",
+      "Ultima_Alteracao": "2026-12-11T01:31:11.897Z",
+      "Dias_Ciclo": null,
+      "URL": "https://dev.azure.com/lamoda/Digital/_workitems/edit/15411"
+    },
+    {
       "ID": 15412,
       "Tipo": "User Story",
       "Titulo": "[LP][MY] Vulnerabilidades PHP e NODE.js",
@@ -7310,14 +7325,14 @@
       "ID": 15501,
       "Tipo": "Task",
       "Titulo": "[LP] Brinde",
-      "Status": "Code Review",
+      "Status": "Homologação",
       "Sprint": "Digital\\Sprint 50-2026",
       "Responsavel": "Marlon Cligio Almeida Coutinho",
       "Tags": "UX",
       "ID_Pai": 15397,
       "Story_Points": 3,
       "Data_Criacao": "2026-10-29T18:16:13.26Z",
-      "Ultima_Alteracao": "2026-12-10T17:55:24.93Z",
+      "Ultima_Alteracao": "2026-12-11T02:07:34.36Z",
       "Dias_Ciclo": null,
       "URL": "https://dev.azure.com/lamoda/Digital/_workitems/edit/15501"
     },
@@ -7745,14 +7760,14 @@
       "ID": 16192,
       "Tipo": "Task",
       "Titulo": "[MY] Brinde",
-      "Status": "Code Review",
+      "Status": "Homologação",
       "Sprint": "Digital\\Sprint 50-2026",
       "Responsavel": "Marlon Cligio Almeida Coutinho",
       "Tags": "UX",
       "ID_Pai": 15397,
       "Story_Points": 3,
       "Data_Criacao": "2026-12-01T18:46:20.043Z",
-      "Ultima_Alteracao": "2026-12-10T17:56:21.117Z",
+      "Ultima_Alteracao": "2026-12-11T02:08:21.92Z",
       "Dias_Ciclo": null,
       "URL": "https://dev.azure.com/lamoda/Digital/_workitems/edit/16192"
     },
@@ -7967,6 +7982,36 @@
       "URL": "https://dev.azure.com/lamoda/Digital/_workitems/edit/16335"
     },
     {
+      "ID": 16491,
+      "Tipo": "Bug",
+      "Titulo": "[LP] Pop-up de captação de leads MOB.",
+      "Status": "Code Review",
+      "Sprint": "Digital\\Sprint 50-2026",
+      "Responsavel": "Felipe da Silva",
+      "Tags": "ecommerce",
+      "ID_Pai": 15411,
+      "Story_Points": null,
+      "Data_Criacao": "2026-12-10T16:39:30.107Z",
+      "Ultima_Alteracao": "2026-12-11T01:47:56.25Z",
+      "Dias_Ciclo": null,
+      "URL": "https://dev.azure.com/lamoda/Digital/_workitems/edit/16491"
+    },
+    {
+      "ID": 16492,
+      "Tipo": "Bug",
+      "Titulo": "[MY] Pop-up de captação de leads MOB.",
+      "Status": "Code Review",
+      "Sprint": "Digital\\Sprint 50-2026",
+      "Responsavel": "Felipe da Silva",
+      "Tags": "ecommerce",
+      "ID_Pai": 15411,
+      "Story_Points": null,
+      "Data_Criacao": "2026-12-10T16:39:38.807Z",
+      "Ultima_Alteracao": "2026-12-11T01:53:58.163Z",
+      "Dias_Ciclo": null,
+      "URL": "https://dev.azure.com/lamoda/Digital/_workitems/edit/16492"
+    },
+    {
       "ID": 16493,
       "Tipo": "User Story",
       "Titulo": "[LP][MY] Melhorias template de Black Friday",
@@ -7980,6 +8025,36 @@
       "Ultima_Alteracao": "2026-12-10T19:04:31.033Z",
       "Dias_Ciclo": null,
       "URL": "https://dev.azure.com/lamoda/Digital/_workitems/edit/16493"
+    },
+    {
+      "ID": 16494,
+      "Tipo": "Task",
+      "Titulo": "[LP] Melhorias template de Black Friday",
+      "Status": "Code Review",
+      "Sprint": "Digital\\Sprint 51-2026",
+      "Responsavel": "Felipe da Silva",
+      "Tags": "ecommerce",
+      "ID_Pai": 16493,
+      "Story_Points": null,
+      "Data_Criacao": "2026-12-10T16:45:52.69Z",
+      "Ultima_Alteracao": "2026-12-11T01:17:57.413Z",
+      "Dias_Ciclo": null,
+      "URL": "https://dev.azure.com/lamoda/Digital/_workitems/edit/16494"
+    },
+    {
+      "ID": 16495,
+      "Tipo": "Task",
+      "Titulo": "[MY] Melhorias template de Black Friday",
+      "Status": "Code Review",
+      "Sprint": "Digital\\Sprint 51-2026",
+      "Responsavel": "Felipe da Silva",
+      "Tags": "ecommerce",
+      "ID_Pai": 16493,
+      "Story_Points": null,
+      "Data_Criacao": "2026-12-10T16:46:03.25Z",
+      "Ultima_Alteracao": "2026-12-11T01:28:28.45Z",
+      "Dias_Ciclo": null,
+      "URL": "https://dev.azure.com/lamoda/Digital/_workitems/edit/16495"
     }
   ]
 }
