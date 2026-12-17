@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-16T20:20:15.542Z",
+  "geradoEm": "2026-12-17T17:14:52.149Z",
   "itens": [
     {
       "ID": 9906,
@@ -7055,30 +7055,30 @@
       "ID": 15413,
       "Tipo": "Task",
       "Titulo": "[LP] Vulnerabilidades PHP e NODE.js",
-      "Status": "Release",
+      "Status": "Closed",
       "Sprint": "Digital\\Sprint 51-2026",
       "Responsavel": "Felipe da Silva",
       "Tags": "SI",
       "ID_Pai": 15412,
       "Story_Points": null,
       "Data_Criacao": "2026-10-22T21:12:41.75Z",
-      "Ultima_Alteracao": "2026-12-15T13:55:53.86Z",
-      "Dias_Ciclo": null,
+      "Ultima_Alteracao": "2026-12-17T14:24:02.97Z",
+      "Dias_Ciclo": 50.8,
       "URL": "https://dev.azure.com/lamoda/Digital/_workitems/edit/15413"
     },
     {
       "ID": 15414,
       "Tipo": "Task",
       "Titulo": "[MY] Vulnerabilidades PHP e NODE.js",
-      "Status": "Release",
+      "Status": "Closed",
       "Sprint": "Digital\\Sprint 51-2026",
       "Responsavel": "Felipe da Silva",
       "Tags": "SI",
       "ID_Pai": 15412,
       "Story_Points": null,
       "Data_Criacao": "2026-10-22T21:12:50.31Z",
-      "Ultima_Alteracao": "2026-12-15T13:55:55.113Z",
-      "Dias_Ciclo": null,
+      "Ultima_Alteracao": "2026-12-17T14:24:03.947Z",
+      "Dias_Ciclo": 48.1,
       "URL": "https://dev.azure.com/lamoda/Digital/_workitems/edit/15414"
     },
     {
@@ -7340,14 +7340,14 @@
       "ID": 15500,
       "Tipo": "Task",
       "Titulo": "[LP] Cards de produto",
-      "Status": "Active",
+      "Status": "Homologação",
       "Sprint": "Digital\\Sprint 51-2026",
       "Responsavel": "Marlon Cligio Almeida Coutinho",
       "Tags": "UX",
       "ID_Pai": 15397,
       "Story_Points": 5,
       "Data_Criacao": "2026-10-29T18:14:22.167Z",
-      "Ultima_Alteracao": "2026-12-14T13:42:54.08Z",
+      "Ultima_Alteracao": "2026-12-17T00:24:10.403Z",
       "Dias_Ciclo": null,
       "URL": "https://dev.azure.com/lamoda/Digital/_workitems/edit/15500"
     },
@@ -7605,6 +7605,21 @@
       "Ultima_Alteracao": "2026-11-16T13:10:02.287Z",
       "Dias_Ciclo": 3.9,
       "URL": "https://dev.azure.com/lamoda/Digital/_workitems/edit/15751"
+    },
+    {
+      "ID": 15752,
+      "Tipo": "Problema",
+      "Titulo": "[LP] Header Tooltip mob não exibe todas as informações",
+      "Status": "New",
+      "Sprint": "Digital\\Sprint 51-2026",
+      "Responsavel": "Gustavo De Souza Arruda",
+      "Tags": "ecommerce",
+      "ID_Pai": "Nenhum",
+      "Story_Points": null,
+      "Data_Criacao": "2026-11-12T14:29:22.18Z",
+      "Ultima_Alteracao": "2026-12-17T15:13:32.56Z",
+      "Dias_Ciclo": null,
+      "URL": "https://dev.azure.com/lamoda/Digital/_workitems/edit/15752"
     },
     {
       "ID": 15816,
@@ -8090,15 +8105,15 @@
       "ID": 16546,
       "Tipo": "User Story",
       "Titulo": "[LP][MY] Mensagem pros clientes manutenção SAP",
-      "Status": "Homologação",
+      "Status": "Closed",
       "Sprint": "Digital\\Sprint 51-2026",
       "Responsavel": "Gustavo De Souza Arruda",
       "Tags": "PD",
       "ID_Pai": "Nenhum",
       "Story_Points": null,
       "Data_Criacao": "2026-12-11T17:16:19.533Z",
-      "Ultima_Alteracao": "2026-12-16T13:42:25.507Z",
-      "Dias_Ciclo": null,
+      "Ultima_Alteracao": "2026-12-17T13:32:41.657Z",
+      "Dias_Ciclo": 5.8,
       "URL": "https://dev.azure.com/lamoda/Digital/_workitems/edit/16546"
     },
     {
@@ -8162,6 +8177,21 @@
       "URL": "https://dev.azure.com/lamoda/Digital/_workitems/edit/16580"
     },
     {
+      "ID": 16659,
+      "Tipo": "Bug",
+      "Titulo": "[LP] Header Tooltip mob não exibe todas as informações",
+      "Status": "Active",
+      "Sprint": "Digital\\Sprint 51-2026",
+      "Responsavel": "Felipe da Silva",
+      "Tags": "ecommerce",
+      "ID_Pai": 15752,
+      "Story_Points": null,
+      "Data_Criacao": "2026-12-15T14:19:26.74Z",
+      "Ultima_Alteracao": "2026-12-17T15:13:48.573Z",
+      "Dias_Ciclo": null,
+      "URL": "https://dev.azure.com/lamoda/Digital/_workitems/edit/16659"
+    },
+    {
       "ID": 16673,
       "Tipo": "Problema",
       "Titulo": "[LP] Erro checkout - Valores divergentes",
@@ -8172,7 +8202,7 @@
       "ID_Pai": "Nenhum",
       "Story_Points": null,
       "Data_Criacao": "2026-12-16T14:38:06.34Z",
-      "Ultima_Alteracao": "2026-12-16T14:41:59.777Z",
+      "Ultima_Alteracao": "2026-12-17T13:32:19.64Z",
       "Dias_Ciclo": null,
       "URL": "https://dev.azure.com/lamoda/Digital/_workitems/edit/16673"
     },
