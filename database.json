@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-17T22:13:53.059Z",
+  "geradoEm": "2026-12-18T16:49:30.849Z",
   "itens": [
     {
       "ID": 9906,
@@ -7577,6 +7577,21 @@
       "URL": "https://dev.azure.com/lamoda/Digital/_workitems/edit/15741"
     },
     {
+      "ID": 15745,
+      "Tipo": "Problema",
+      "Titulo": "[LP][MY] Ao acessar uma página e Voltar para a home o Scroll está sempre no topo",
+      "Status": "New",
+      "Sprint": "Digital\\Sprint 51-2026",
+      "Responsavel": "Gustavo De Souza Arruda",
+      "Tags": "ecommerce",
+      "ID_Pai": "Nenhum",
+      "Story_Points": null,
+      "Data_Criacao": "2026-11-12T13:58:45.217Z",
+      "Ultima_Alteracao": "2026-12-18T14:42:40.787Z",
+      "Dias_Ciclo": null,
+      "URL": "https://dev.azure.com/lamoda/Digital/_workitems/edit/15745"
+    },
+    {
       "ID": 15750,
       "Tipo": "Problema",
       "Titulo": "[LP] Trocas e Devoluções - Alterar Link no Menu",
@@ -8180,16 +8195,46 @@
       "ID": 16659,
       "Tipo": "Bug",
       "Titulo": "[LP] Header Tooltip mob não exibe todas as informações",
-      "Status": "Active",
+      "Status": "Code Review",
       "Sprint": "Digital\\Sprint 51-2026",
       "Responsavel": "Felipe da Silva",
       "Tags": "ecommerce",
       "ID_Pai": 15752,
       "Story_Points": null,
       "Data_Criacao": "2026-12-15T14:19:26.74Z",
-      "Ultima_Alteracao": "2026-12-17T15:13:48.573Z",
+      "Ultima_Alteracao": "2026-12-18T14:42:00.823Z",
       "Dias_Ciclo": null,
       "URL": "https://dev.azure.com/lamoda/Digital/_workitems/edit/16659"
+    },
+    {
+      "ID": 16660,
+      "Tipo": "Bug",
+      "Titulo": "[LP] Ao acessar uma página e Voltar para a home o Scroll está sempre no topo",
+      "Status": "Active",
+      "Sprint": "Digital\\Sprint 51-2026",
+      "Responsavel": "Felipe da Silva",
+      "Tags": "ecommerce",
+      "ID_Pai": 15745,
+      "Story_Points": null,
+      "Data_Criacao": "2026-12-15T14:19:51.417Z",
+      "Ultima_Alteracao": "2026-12-18T14:43:04.13Z",
+      "Dias_Ciclo": null,
+      "URL": "https://dev.azure.com/lamoda/Digital/_workitems/edit/16660"
+    },
+    {
+      "ID": 16661,
+      "Tipo": "Bug",
+      "Titulo": "[MY] Ao acessar uma página e Voltar para a home o Scroll está sempre no topo",
+      "Status": "New",
+      "Sprint": "Digital\\Sprint 51-2026",
+      "Responsavel": "Felipe da Silva",
+      "Tags": "ecommerce",
+      "ID_Pai": 15745,
+      "Story_Points": null,
+      "Data_Criacao": "2026-12-15T14:20:05.817Z",
+      "Ultima_Alteracao": "2026-12-18T14:42:55.81Z",
+      "Dias_Ciclo": null,
+      "URL": "https://dev.azure.com/lamoda/Digital/_workitems/edit/16661"
     },
     {
       "ID": 16673,
