@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-22T18:00:27.534Z",
+  "geradoEm": "2026-12-22T23:16:25.048Z",
   "itens": [
     {
       "ID": 9906,
@@ -3717,7 +3717,7 @@
       "ID_Pai": "Nenhum",
       "Story_Points": null,
       "Data_Criacao": "2026-08-11T16:31:13.65Z",
-      "Ultima_Alteracao": "2026-12-21T15:51:04.77Z",
+      "Ultima_Alteracao": "2026-12-22T19:31:47.183Z",
       "Dias_Ciclo": null,
       "URL": "https://dev.azure.com/lamoda/Digital/_workitems/edit/14114"
     },
@@ -8270,14 +8270,14 @@
       "ID": 16729,
       "Tipo": "User Story",
       "Titulo": "[LP][MY][BO] Parametrização mínimo de parcela e quantidade no site editor",
-      "Status": "Homologação",
+      "Status": "Aguardando Deploy",
       "Sprint": "Digital\\Sprint 51-2026",
       "Responsavel": "Gustavo De Souza Arruda",
       "Tags": "ecommerce",
       "ID_Pai": "Nenhum",
       "Story_Points": null,
       "Data_Criacao": "2026-12-21T18:53:06.99Z",
-      "Ultima_Alteracao": "2026-12-22T17:55:43.163Z",
+      "Ultima_Alteracao": "2026-12-22T20:13:20.023Z",
       "Dias_Ciclo": null,
       "URL": "https://dev.azure.com/lamoda/Digital/_workitems/edit/16729"
     },
@@ -8315,16 +8315,46 @@
       "ID": 16732,
       "Tipo": "Task",
       "Titulo": "[BO] Parametrização mínimo de parcela e quantidade no site editor",
-      "Status": "Homologação",
+      "Status": "Aguardando Deploy",
       "Sprint": "Digital\\Sprint 51-2026",
       "Responsavel": "Lucas Soares Bomfim Silva",
       "Tags": "ecommerce",
       "ID_Pai": 16729,
       "Story_Points": null,
       "Data_Criacao": "2026-12-21T19:33:46.803Z",
-      "Ultima_Alteracao": "2026-12-22T15:13:09.223Z",
+      "Ultima_Alteracao": "2026-12-22T21:30:32.413Z",
       "Dias_Ciclo": null,
       "URL": "https://dev.azure.com/lamoda/Digital/_workitems/edit/16732"
+    },
+    {
+      "ID": 16752,
+      "Tipo": "User Story",
+      "Titulo": "[LP] Ambiente FastStore",
+      "Status": "New",
+      "Sprint": "Digital\\Sprint 52-2027",
+      "Responsavel": "Gustavo De Souza Arruda",
+      "Tags": "PD",
+      "ID_Pai": "Nenhum",
+      "Story_Points": null,
+      "Data_Criacao": "2026-12-22T19:27:50.693Z",
+      "Ultima_Alteracao": "2026-12-22T19:31:44.713Z",
+      "Dias_Ciclo": null,
+      "URL": "https://dev.azure.com/lamoda/Digital/_workitems/edit/16752"
+    },
+    {
+      "ID": 16753,
+      "Tipo": "Task",
+      "Titulo": "[LP] Ambiente FastStore",
+      "Status": "New",
+      "Sprint": "Digital\\Sprint 52-2027",
+      "Responsavel": "Daniel Fedatto",
+      "Tags": "PD",
+      "ID_Pai": 16752,
+      "Story_Points": null,
+      "Data_Criacao": "2026-12-22T19:31:03.867Z",
+      "Ultima_Alteracao": "2026-12-22T20:19:23.34Z",
+      "Dias_Ciclo": null,
+      "URL": "https://dev.azure.com/lamoda/Digital/_workitems/edit/16753"
     }
   ]
 }
