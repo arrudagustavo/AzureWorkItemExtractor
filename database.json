@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-22T23:16:25.048Z",
+  "geradoEm": "2026-12-23T17:56:45.240Z",
   "itens": [
     {
       "ID": 9906,
@@ -8210,14 +8210,14 @@
       "ID": 16660,
       "Tipo": "Bug",
       "Titulo": "[LP] Ao acessar uma página e Voltar para a home o Scroll está sempre no topo",
-      "Status": "New",
+      "Status": "Active",
       "Sprint": "Digital\\Sprint 51-2026",
       "Responsavel": "Felipe da Silva",
       "Tags": "ecommerce",
       "ID_Pai": 15745,
       "Story_Points": null,
       "Data_Criacao": "2026-12-15T14:19:51.417Z",
-      "Ultima_Alteracao": "2026-12-21T15:04:31.3Z",
+      "Ultima_Alteracao": "2026-12-23T12:06:16.213Z",
       "Dias_Ciclo": null,
       "URL": "https://dev.azure.com/lamoda/Digital/_workitems/edit/16660"
     },
