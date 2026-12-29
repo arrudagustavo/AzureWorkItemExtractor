@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-28T21:33:53.088Z",
+  "geradoEm": "2026-12-29T18:55:15.967Z",
   "itens": [
     {
       "ID": 9906,
@@ -8355,6 +8355,21 @@
       "Ultima_Alteracao": "2026-12-28T15:27:13.57Z",
       "Dias_Ciclo": null,
       "URL": "https://dev.azure.com/lamoda/Digital/_workitems/edit/16753"
+    },
+    {
+      "ID": 16794,
+      "Tipo": "User Story",
+      "Titulo": "Release LP V5.47.0",
+      "Status": "Closed",
+      "Sprint": "Digital\\Sprint 52-2027",
+      "Responsavel": "Gustavo De Souza Arruda",
+      "Tags": "PD",
+      "ID_Pai": 16795,
+      "Story_Points": 3,
+      "Data_Criacao": "2026-12-28T17:43:01.403Z",
+      "Ultima_Alteracao": "2026-12-29T16:10:18.2Z",
+      "Dias_Ciclo": null,
+      "URL": "https://dev.azure.com/lamoda/Digital/_workitems/edit/16794"
     }
   ]
 }
